@@ -16,6 +16,7 @@
 - `styles/base.css`
 - `styles/layout.css`
 - `styles/components.css`
+- `styles/hero.css`
 - `styles/home.css`
 - `styles/themes.css`
 - `styles/workspace.css`
