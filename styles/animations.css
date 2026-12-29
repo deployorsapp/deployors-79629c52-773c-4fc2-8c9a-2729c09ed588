@@ -1,2 +1,6 @@
 
+.stage .mock-window{animation:stage-float 6s ease-in-out infinite}
+.stage .float-note{animation:note-float 4s ease-in-out infinite}
+@keyframes stage-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes note-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
